@@ -4,8 +4,8 @@ excerpt: "My master's thesis on tracking a person and navigating around others i
 collection: portfolio
 ---
 
-<video width="100%" autoplay loop muted playsinline preload="metadata">
-  <source src="videos/demo2_third_kdenlive_blurred-compressed.mp4" type="video/mp4">
+<video style="width: 100%; height: auto;" autoplay loop muted playsinline preload="metadata">
+  <source src="{{ '/videos/demo2_third_kdenlive_blurred-compressed.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
