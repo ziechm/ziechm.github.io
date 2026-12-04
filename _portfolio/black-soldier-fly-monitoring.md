@@ -1,6 +1,6 @@
 ---
 title: "Black soldier fly monitoring"
-excerpt: "An end-to-end workflow for tracking a black soldier fly population over time.<br/><img src='/images/500x300.png' alt='Thesis project preview' style='width:100%;max-width:400px;height:auto;'>"
+excerpt: "An end-to-end workflow for tracking a black soldier fly population over time.<br/><img src='/images/500x300.png' alt='Thesis project preview' style='width:100%;max-width:500px;height:auto;'>"
 collection: portfolio
 ---
 
