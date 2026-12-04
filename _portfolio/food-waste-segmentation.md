@@ -1,6 +1,6 @@
 ---
 title: "Food waste analysis for feed optimization"
-excerpt: "An exploratory image analysis workflow for estimating food waste composition.<br/><img src='/images/500x300.png'>"
+excerpt: "An exploratory image analysis workflow for estimating food waste composition.<br/><img src='/images/segmentation.png'>"
 collection: portfolio
 ---
 

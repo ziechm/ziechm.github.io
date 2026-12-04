@@ -1,6 +1,6 @@
 ---
 title: "Person-following mobile robot"
-excerpt: "My master's thesis on tracking a person and navigating around others in shared indoor spaces."
+excerpt: "My master's thesis on tracking a person and navigating around others in shared indoor spaces.<br/><img src='/images/thesis_title.png'>"
 collection: portfolio
 ---
 
