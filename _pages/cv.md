@@ -9,10 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-**Robotics, Perception & Embedded AI** | M.Sc. Automation Engineering
-
-Aachen, Germany | +49 157 50341889 | [maxi.ziech@gmail.com](mailto:maxi.ziech@gmail.com)
-
 ## Skills
 
 - **Programming:** C++, Python, MATLAB/Simulink, Git, ROS, Linux
