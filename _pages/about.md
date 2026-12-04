@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-Still in progress..
+Still under construction.
