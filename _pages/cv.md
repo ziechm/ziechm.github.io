@@ -63,4 +63,4 @@ redirect_from:
 ## Languages
 
 - **German:** Native
-- **English:** C2
+- **English:** Fluent
