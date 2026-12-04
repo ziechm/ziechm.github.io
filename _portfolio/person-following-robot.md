@@ -4,6 +4,11 @@ excerpt: "My master's thesis on tracking a person and navigating around others i
 collection: portfolio
 ---
 
+<video width="100%" autoplay loop muted playsinline preload="metadata">
+  <source src="videos/demo2_third_kdenlive_blurred-compressed.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 For my master's thesis, I developed and evaluated a person-following framework for a mobile robot. The challenge was to keep track of the intended person when people crossed paths or temporarily disappeared from view, while moving around other pedestrians.
 
 ## What I worked on
